@@ -34,3 +34,13 @@ minetest.register_craft({
 	{"basic_materials:silver_wire", "technic:lv_transformer", "technic:lv_cable"}
   }
 })
+
+minetest.register_craft({
+	output = "technic_more_machines:lv_rat_wheel",
+	recipe = {
+	{"default:steel_ingot", "basic_materials:gear_steel", "default:steel_ingot"},
+	{"basic_materials:gear_steel", "mobs_animal:rat_set", "basic_materials:gear_steel"},
+	{"basic_materials:silver_wire", "technic:lv_transformer", "technic:lv_cable"}
+  }
+})
+
